@@ -1,0 +1,17 @@
+{
+  "name": "stagehand-simple",
+  "version": "1.0.0",
+  "description": "Simple automation testing with Stagehand + Playwright",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:ui": "playwright test --ui"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.52.0",
+    "@browserbasehq/stagehand": "^3.0.7",
+    "dotenv": "^16.4.5",
+    "typescript": "^5.2.2",
+    "zod": "^3.25.76"
+  }
+}
